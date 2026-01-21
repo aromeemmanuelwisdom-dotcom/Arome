@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Day 3 Catch-Up</title>
+<style>
+/* ADD THIS TO THE CSS SECTION */
+/* Style for the Read More Wrap */
+.brand-wrap {
+background: #4FE0CC;
+border-radius: 40px;
+margin-bottom: 50px;
+
+
+border: 10px solid cyan;
+overflow: hidden;
+}
+	summary {
+padding: 12px;
+	 background-color:#145346; /*Dark Emerald */
+	      color: white;
+	  cursor: pointer;
+	   font-weight: bold;
+      outline: none;
+	                    	                        }
+	 summary:hover {
+ background-color: #145346; /* Purple hover */
+	    }
+	   .content {
+	    padding: 15px;
+	    text-align: left;
+
+	    color: solid black;
+	  line-height: 1.6;
+	  }  
+
+
+/* 1. Styling the Stats Bar */
+.stats-container {
+display: flex;
+justify-content: space-around;
+background: #145346;
+padding: 15px;
+border-radius: 15px;
+margin: 20px 0;
+ }
+
+.stat {
+display: flex;
+flex-direction: column;
+  }
+
+.stat strong {
+font-size: 1.2rem;
+ color: cyan;
+}
+.stat span {
+ font-size: 0.7rem;
+text-transform: uppercase;
+color: #888;
+  }
+
+ /* 2. THE MOBILE MAGIC (Media Query) */
+@media (max-width: 480px) {
+.profile-card {
+width: 95%;      /* Takes up more space on small phones */
+padding: 20px;   /* Shrinks padding so text doesn't choke */
+}
+h1 { font-size: 1.5rem; } /* Makes name fit on one line */
+	                        	        	        	            	    	                            
+/* 1. Global Setup */
+body {
+background-color: #145346;
+color: tan;
+font-family: 'Segoe UI', sans-serif;
+text-align: center;
+margin: 0;
+padding: 100px 20px 40px 20px;
+}
+
+/* 2. The Sticky Header (Day 3 Lesson) */
+.top-nav {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+background-color: #007bff;
+color: tan;
+padding: 15px 0;
+font-weight: bold;
+display: flex;
+justify-content: space-around;
+align-items: center;
+z-index: 1000;
+box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+.status-dot {
+background: pink;
+border: none;
+color: blue;
+padding: 5px 12px;
+border-radius: 20px;
+font-size: 0.8rem;
+animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+0% { opacity: 1; }
+50% { opacity: 0.5; }
+100% { opacity: 1; }
+}
+
+/* 3. The Profile Card (Day 1 & 2 combined) */
+.profile-card {
+background-color: cyan;
+color: #145346;
+max-width: 400px;
+width: 90%;
+margin: 0 auto;
+padding: 30px;
+border-radius: 25px;
+box-shadow: 0px 15px 35px rgba(0,0,0,0.5);
+}
+
+img {
+width: 130px;
+height: 130px;
+border-radius: 50%;
+border: 4px solid #145346;
+object-fit: cover;
+margin-bottom: 15px;
+}
+
+/* 4. Interactive Buttons */
+a {
+display: block;
+background-color: #145346;
+color: black;
+padding: 14px;
+margin: 12px auto;
+text-decoration: none;
+border-radius: 50px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+a:hover {
+background-color: white;
+transform: translateY(-3px);
+box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+hr { border: 0; border-top: 1px solid #145346; margin: 20px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- STICKY HEADER -->
+<header class="top-nav">
+<span>PORTFOLIO 2026</span>
+<button class="status-dot">Active</button>
+</header>
+
+<h1>My Web Dev Journey</h1>
+
+<div class="profile-card">
+<!-- Placeholder image - Replace with your photo link! -->
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSUSNIjU0SUdio1ORWFDZOHQ3qDPM_MdppOJSMzxRb7CpRXO7vds4hpHM&s=10" alt="Profile">
+
+<h1>AROME EMMANUEL</h1>
+<p>Aspiring Front-End Developer | Learning with @feranmi</p>
+
+<hr>
+
+<h2>My Tech Skills</h2>
+<p>* HTML5 Semantics</p>
+</p> * Termux</p>
+</p> * Folder Management</p>
+
+<hr>
+
+<h2>About Me</h2>
+<p>Passionate about building digital experiences and fostering online communities through innovative technology solutions.
+</p>
+<div class="stats-container">
+<div class="stat">
+<strong>3</strong>
+<span>Days</span>
+</div>
+<div class="stat">
+<strong>12</strong>
+<span>Projects</span>
+</div>
+<div class="stat">
+<strong>100%</strong>
+<span>Focus</span>
+</div>
+</div>
+<hr>
+
+
+
+<details class="brand-wrap">
+<summary>BIO</summary>
+<div class="content">
+<p>Front-end web development enthusiast 📚💻 | Learning the ropes of coding one line at a time | Turning ideas into interactive experiences 🌐 | Passionate about building user-friendly interfaces and growing into a web dev pro 🚀
+</p>
+</div>
+</details>
+<h2>Connect With Me</h2>
+<a href="mailto: aromeemmanuelwisdom@gmail.com">📧 Email Me</a>
+<a href="https://github.com/aromeemmanuelwisdom-dotcom/Arome.git" target="_blank">💻 GitHub Respositoies
+<a href="https://x.com/TomCruise47442" target="_blank">🐦 Follow me on twitter
+<a href="https://wa.me/2348086198191">📱 WhatsApp Me</a>
+</div>
+
+</body>
+</html>
+
+
+
+
+
